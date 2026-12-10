@@ -1,0 +1,22 @@
+# Flow
+
+The approved plan: every slide, its one idea, what shows on arrival and what each click adds.
+Change it only with the owner, and record the change in `DECISIONS.md`.
+
+**Talk:** <title> · **Audience:** <who, where> · **Length:** <minutes> · **Language:** <language, direction>
+
+| # | Slide | Idea | Arrival | Clicks | Status |
+|---|---|---|---|---|---|
+| 01 | الغلاف | <idea> | the cover | none | approved YYYY-MM-DD |
+
+<!-- one section per slide
+## NN · <title>
+**Idea:** <one sentence>
+**Arrival:** <what the audience sees when the slide comes up>
+**Clicks:**
+1. <one new piece of information>
+2. <…>
+**Media:** <files needed, and whether we have them>
+**References:** <ids in content/references.ts, or none>
+**Status:** draft | approved YYYY-MM-DD | built | placeholders
+-->

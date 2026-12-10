@@ -1,0 +1,15 @@
+# Progress
+
+Newest entry on top. Keep each entry short: what changed, evidence, open questions, next step.
+
+<!-- template
+## YYYY-MM-DD: <what this session did>
+
+- Changed: <slides and files, and what was deliberately left alone>
+- Decisions: D-0NN, D-0NN
+- Evidence: <commands run, port, sizes, steps checked, numbers measured, screenshots looked at>
+- Not verified: <what and why>
+- Open: <questions waiting for the owner, missing files>
+
+**Next:** <the one next step>
+-->

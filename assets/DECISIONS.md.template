@@ -1,0 +1,15 @@
+# Decisions
+
+Every decision that changes the design, the content, the structure, the tools or the rules of this deck.
+Newest on top, numbered, never deleted: when a decision is replaced, add the new one and mark the old one
+"Replaced by D-0NN". Write the owner's words in «» when they decided it.
+
+Types: identity · design · content · structure · flow · tool · rule · rejected
+
+<!-- template
+## D-001 · YYYY-MM-DD · type · slide(s) or "all"
+**Decision:** what is now true, in one or two sentences.
+**Why / who:** the owner's words, or the reason and who agreed.
+**Options shown:** (when there was a choice) what else was on the table.
+**Replaces:** D-0NN (or leave out).
+-->

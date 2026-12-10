@@ -1,0 +1,33 @@
+# CLAUDE.md
+
+<Deck title>: a live presentation in code (`/deck`), Next.js + React + Tailwind + Motion, <language>, <direction>.
+Built with the `presentation-builder` skill. Read `DECISIONS.md` (all of it) and the top entry of `progress.md`
+before changing anything; `FLOW.md` is the approved slide plan.
+
+## Run and check
+- `npm run dev` for work; check visuals on the production build: `npm run build && npx next start -p 3200`.
+- Deck `/deck#NN` · presenter window `/deck/presenter` · identity gallery `/covers`.
+- References PDF: `node ~/.claude/skills/presentation-builder/scripts/references_pdf.mjs --project .`
+
+## Map
+- `deck/registry.ts` slide order, numbers, titles, status
+- `deck/slides/<Topic>.tsx` one slide per file; each exports its `steps`
+- `deck/content/copy.ts` every word on screen (approved wording) · `content/references.ts` tools and links (data only)
+- `deck/media/media.ts` media slots · `deck/theme.ts` identity tokens (no imports)
+- `deck/engine/` player, stage, state, presenter channel · `deck/kit/` shared parts (Show, beats, SlideTitle, …)
+
+## Presentation rules
+- A live talk, not a website: no links, URL text or "open" hints on screen. References go in the references PDF.
+  Hidden-link exceptions: <none yet, or list them with their DECISIONS.md id>.
+- Nothing depends on hover or the pointer; everything is judged from the back of the room.
+- One idea per slide, one new piece of information per click; nothing already visible moves; back always works.
+- Less is more: a card is a mark, a name and one line. Details are said aloud or go in the references PDF.
+- New visual elements: 4 options (the presentation-builder skill, `references/components.md`), then wait for the owner's pick.
+- Keep the owner's wording exactly. Record every design, content or structure decision in `DECISIONS.md`.
+
+## Ask the owner before
+Changing the identity or approved text, adding a dependency, installing large tools, deleting work (it goes to the Trash),
+pushing or publishing.
+
+## End of session
+Add an entry at the top of `progress.md` (what changed, evidence, open questions, **Next**).
