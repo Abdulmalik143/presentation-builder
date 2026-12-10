@@ -194,6 +194,15 @@ number in the URL, the overview, the development view, and the presenter window
 (`references/presenter-window.md`). Check it with the cover plus one empty slide before
 you build content.
 
+**Ask where the presenter's toolbar goes** (previous, slide number, next) before you build
+it: bottom right, bottom left, or bottom centre. It is the user's choice. Propose the side
+the deck's language reads from: **right for Arabic (RTL)**, **left for English (LTR)**, and
+mark that option as your recommendation. Write the answer as `toolbar` in `deck/theme.ts`
+(`deck/theme.json` for plain HTML) and record it in `DECISIONS.md`. The toolbar never
+lands on the other side by accident: a physical `left`/`right` in its CSS, or a logical
+`start`/`end` read in the wrong direction, has put an Arabic deck's toolbar on the left
+before.
+
 ## Phase 5: Slides, in batches
 
 Build 3 to 6 slides per batch, then let the user look. Polishing ahead of their look is

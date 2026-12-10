@@ -19,7 +19,8 @@ index.html            every slide, as <section class="slide"> inside #stage
 presenter.html        the presenter window
 deck/deck.css         tokens (CSS variables), stage, reveals, shared parts
 deck/deck.js          the engine
-deck/theme.json       identity tokens: the same shape as THEME in engine.md (the references PDF reads it)
+deck/theme.json       identity tokens: the same shape as THEME in engine.md (the references PDF reads it),
+                      including "toolbar": "right" | "left" | "center" (the user's pick, SKILL.md Phase 4)
 deck/references.json  { "doc": { … }, "items": [ … ] }: the same fields as references-pdf.md
 assets/               fonts, logos, images, videos
 covers/               the identity gallery (index.html + one <id>.html per direction)

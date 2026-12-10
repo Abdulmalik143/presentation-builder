@@ -83,6 +83,9 @@ export const THEME = {
     // … or a Google Fonts stylesheet: css: "https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;700&display=swap",
   },
   radius: 24,
+  // the presenter's toolbar: the user's pick (SKILL.md, Phase 4). Default proposal:
+  // "right" for an Arabic/RTL deck, "left" for an English/LTR deck. "center" is also allowed.
+  toolbar: "right",
 } as const;
 
 /** Type scale, authored on the 1920×1080 stage. */
@@ -523,7 +526,21 @@ component (the key resets the state when slides are added during development).
 | D | development view |
 | O | overview of all slides |
 
-The presenter's toolbar sits in a bottom corner, appears when the mouse moves and fades
+The presenter's toolbar sits at the bottom, on the side `THEME.toolbar` names (the user's
+pick: right, left or centre). Place it with physical CSS so the deck's direction can't
+flip it, and unfold it toward the middle of the screen:
+
+```tsx
+// deck/engine/Deck.tsx: where the toolbar is placed
+const TOOLBAR_POS = {
+  right: "right-6",
+  left: "left-6",
+  center: "left-1/2 -translate-x-1/2",
+}[THEME.toolbar];
+// <div className={`fixed bottom-6 z-50 ${TOOLBAR_POS}`} dir={THEME.dir}> … </div>
+```
+
+It appears when the mouse moves and fades
 after about 2.6 s of rest, together with the cursor. At rest it shows only previous, the
 slide's number and title, and next; while the pointer is on it, it unfolds the step dots
 and the tools (replay, presenter window, overview, development view, full screen). Hover
